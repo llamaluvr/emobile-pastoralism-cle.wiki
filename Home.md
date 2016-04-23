@@ -13,7 +13,7 @@ Here's how to install and run in your browser (OS X)
 
 1. Open the command prompt and navigate to your github project root folder
 2. Type command "cd www"
-3. Run 
+3. Run python -m SimpleHTTPServer 8080
 
 Here's how to install and run on an Android device:
 
